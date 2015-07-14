@@ -1,1 +1,1 @@
-Welcome to the itkhmerangkor.net wiki!
+សម្រាប់កូនខ្មែរ itkhmerangkor.net 
